@@ -13,5 +13,5 @@ def div(x,y):
     else:
         print("Not divided by zero")
 
-
-div(10,5)
+print(div(10,5))
+print(div(10,0))
